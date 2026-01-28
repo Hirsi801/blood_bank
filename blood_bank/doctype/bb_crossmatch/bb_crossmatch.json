@@ -1,0 +1,74 @@
+{
+  "doctype": "DocType",
+  "name": "BB Crossmatch",
+  "module": "Blood Bank",
+  "autoname": "BB-XM-.#####",
+  "fields": [
+    {
+      "fieldname": "request",
+      "label": "Request",
+      "fieldtype": "Link",
+      "options": "BB Blood Request",
+      "reqd": 1
+    },
+    {
+      "fieldname": "patient",
+      "label": "Patient",
+      "fieldtype": "Link",
+      "options": "BB Patient",
+      "reqd": 1
+    },
+    {
+      "fieldname": "allocation",
+      "label": "Allocation",
+      "fieldtype": "Link",
+      "options": "BB Allocation",
+      "reqd": 1
+    },
+    {
+      "fieldname": "overall_result",
+      "label": "Overall Result",
+      "fieldtype": "Select",
+      "options": "Pending\nCompatible\nIncompatible",
+      "default": "Pending",
+      "reqd": 1
+    },
+    {
+      "fieldname": "performed_by",
+      "label": "Performed By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "performed_on",
+      "label": "Performed On",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Units"
+    },
+    {
+      "fieldname": "units",
+      "label": "Units",
+      "fieldtype": "Table",
+      "options": "BB Crossmatch Unit"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "BB Admin",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "BB Lab Tech",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    }
+  ]
+}

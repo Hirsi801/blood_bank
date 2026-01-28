@@ -1,0 +1,85 @@
+{
+  "doctype": "DocType",
+  "name": "BB Donor",
+  "module": "Blood Bank",
+  "autoname": "naming_series:",
+  "naming_series": "BB-DONR-.#####",
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Naming Series",
+      "options": "BB-DONR-.#####",
+      "reqd": 1
+    },
+    {
+      "fieldname": "full_name",
+      "label": "Full Name",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "dob",
+      "label": "Date of Birth",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "gender",
+      "label": "Gender",
+      "fieldtype": "Select",
+      "options": "Male\nFemale\nOther"
+    },
+    {
+      "fieldname": "phone",
+      "label": "Phone",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "abo",
+      "label": "ABO",
+      "fieldtype": "Select",
+      "options": "O\nA\nB\nAB",
+      "reqd": 1
+    },
+    {
+      "fieldname": "rh",
+      "label": "Rh",
+      "fieldtype": "Select",
+      "options": "Positive\nNegative",
+      "reqd": 1
+    },
+    {
+      "fieldname": "is_deferred",
+      "label": "Currently Deferred",
+      "fieldtype": "Check",
+      "default": 0,
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Deferral History"
+    },
+    {
+      "fieldname": "deferrals",
+      "label": "Deferrals",
+      "fieldtype": "Table",
+      "options": "BB Donor Deferral"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "BB Admin",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "BB Front Desk",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    }
+  ]
+}

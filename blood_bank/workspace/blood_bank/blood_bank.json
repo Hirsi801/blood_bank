@@ -1,0 +1,10 @@
+{
+  "doctype": "Workspace",
+  "label": "Blood Bank",
+  "title": "Blood Bank",
+  "module": "Blood Bank",
+  "icon": "blood",
+  "is_standard": 1,
+  "public": 1,
+  "content": "[{\"id\":\"kpi_pending\",\"type\":\"number_card\",\"data\":{\"doctype\":\"BB Blood Request\",\"filters\":[[\"docstatus\",\"=\",0]],\"label\":\"Draft Requests\"}},{\"id\":\"shortcuts\",\"type\":\"shortcuts\",\"data\":{\"shortcuts\":[{\"label\":\"New Donation\",\"type\":\"doctype\",\"link_to\":\"BB Donation\"},{\"label\":\"New Request\",\"type\":\"doctype\",\"link_to\":\"BB Blood Request\"},{\"label\":\"Units\",\"type\":\"doctype\",\"link_to\":\"BB Blood Unit\"},{\"label\":\"Dispatch\",\"type\":\"doctype\",\"link_to\":\"BB Dispatch\"},{\"label\":\"Reports\",\"type\":\"reports\"}]}}]"
+}

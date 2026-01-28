@@ -1,0 +1,33 @@
+{
+  "doctype": "DocType",
+  "name": "BB Allocation Unit",
+  "module": "Blood Bank",
+  "istable": 1,
+  "fields": [
+    {
+      "fieldname": "blood_unit",
+      "label": "Blood Unit",
+      "fieldtype": "Link",
+      "options": "BB Blood Unit",
+      "reqd": 1
+    },
+    {
+      "fieldname": "component",
+      "label": "Component",
+      "fieldtype": "Data",
+      "read_only": 1
+    },
+    {
+      "fieldname": "abo",
+      "label": "ABO",
+      "fieldtype": "Data",
+      "read_only": 1
+    },
+    {
+      "fieldname": "rh",
+      "label": "Rh",
+      "fieldtype": "Data",
+      "read_only": 1
+    }
+  ]
+}

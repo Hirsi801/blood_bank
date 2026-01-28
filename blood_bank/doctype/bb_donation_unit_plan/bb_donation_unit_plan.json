@@ -1,0 +1,27 @@
+{
+  "doctype": "DocType",
+  "name": "BB Donation Unit Plan",
+  "module": "Blood Bank",
+  "istable": 1,
+  "fields": [
+    {
+      "fieldname": "bag_barcode",
+      "label": "Bag/Barcode",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "component",
+      "label": "Component",
+      "fieldtype": "Select",
+      "options": "PRBC\nPlatelets\nPlasma\nCryo\nWhole Blood",
+      "reqd": 1
+    },
+    {
+      "fieldname": "volume_ml",
+      "label": "Volume (ml)",
+      "fieldtype": "Int",
+      "default": 450
+    }
+  ]
+}

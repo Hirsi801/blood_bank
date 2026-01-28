@@ -1,0 +1,42 @@
+[
+  {
+    "doctype": "Role",
+    "role_name": "BB Admin",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "role_name": "BB Front Desk",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "role_name": "BB Lab Tech",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "role_name": "BB Sample Collector",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "role_name": "BB Storekeeper",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "role_name": "BB Dispatcher",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "role_name": "BB Billing",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "role_name": "BB Doctor/Requester",
+    "desk_access": 1
+  }
+]

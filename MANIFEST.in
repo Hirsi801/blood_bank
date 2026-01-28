@@ -1,0 +1,3 @@
+include README.md
+include license.txt
+recursive-include blood_bank *.json *.py *.js *.css *.html *.md *.txt

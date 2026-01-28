@@ -1,0 +1,156 @@
+{
+  "doctype": "DocType",
+  "name": "BB Blood Unit",
+  "module": "Blood Bank",
+  "autoname": "BB-UNIT-.#####",
+  "fields": [
+    {
+      "fieldname": "bag_barcode",
+      "label": "Bag/Barcode",
+      "fieldtype": "Data",
+      "unique": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "serial_no",
+      "label": "Serial No",
+      "fieldtype": "Link",
+      "options": "Serial No",
+      "reqd": 1
+    },
+    {
+      "fieldname": "item_code",
+      "label": "Item Code",
+      "fieldtype": "Link",
+      "options": "Item",
+      "reqd": 1
+    },
+    {
+      "fieldname": "component",
+      "label": "Component",
+      "fieldtype": "Select",
+      "options": "PRBC\nPlatelets\nPlasma\nCryo\nWhole Blood",
+      "reqd": 1
+    },
+    {
+      "fieldname": "abo",
+      "label": "ABO",
+      "fieldtype": "Select",
+      "options": "O\nA\nB\nAB",
+      "reqd": 1
+    },
+    {
+      "fieldname": "rh",
+      "label": "Rh",
+      "fieldtype": "Select",
+      "options": "Positive\nNegative",
+      "reqd": 1
+    },
+    {
+      "fieldname": "volume_ml",
+      "label": "Volume (ml)",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "collection_date",
+      "label": "Collection Date/Time",
+      "fieldtype": "Datetime",
+      "reqd": 1
+    },
+    {
+      "fieldname": "expiry_date",
+      "label": "Expiry Date/Time",
+      "fieldtype": "Datetime",
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "QUARANTINE\nAVAILABLE\nRESERVED\nISSUED\nDISCARDED",
+      "reqd": 1
+    },
+    {
+      "fieldname": "warehouse",
+      "label": "Current Warehouse",
+      "fieldtype": "Link",
+      "options": "Warehouse",
+      "reqd": 1,
+      "read_only": 1
+    },
+    {
+      "fieldname": "donation",
+      "label": "Donation",
+      "fieldtype": "Link",
+      "options": "BB Donation",
+      "reqd": 1
+    },
+    {
+      "fieldname": "sample",
+      "label": "Sample",
+      "fieldtype": "Link",
+      "options": "BB Sample"
+    },
+    {
+      "fieldname": "discard_reason",
+      "label": "Discard Reason",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "References"
+    },
+    {
+      "fieldname": "reserved_for_patient",
+      "label": "Reserved For Patient",
+      "fieldtype": "Link",
+      "options": "BB Patient",
+      "read_only": 1
+    },
+    {
+      "fieldname": "reserved_for_request",
+      "label": "Reserved For Request",
+      "fieldtype": "Link",
+      "options": "BB Blood Request",
+      "read_only": 1
+    },
+    {
+      "fieldname": "issued_to_patient",
+      "label": "Issued To Patient",
+      "fieldtype": "Link",
+      "options": "BB Patient",
+      "read_only": 1
+    },
+    {
+      "fieldname": "issued_dispatch",
+      "label": "Issued Dispatch",
+      "fieldtype": "Link",
+      "options": "BB Dispatch",
+      "read_only": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "BB Admin",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "BB Storekeeper",
+      "read": 1,
+      "write": 1
+    },
+    {
+      "role": "BB Lab Tech",
+      "read": 1,
+      "write": 1
+    },
+    {
+      "role": "BB Dispatcher",
+      "read": 1
+    }
+  ]
+}

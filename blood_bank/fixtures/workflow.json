@@ -1,0 +1,58 @@
+[
+  {
+    "doctype": "Workflow",
+    "workflow_name": "BB Donation Workflow",
+    "document_type": "BB Donation",
+    "is_active": 1,
+    "workflow_state_field": "workflow_state",
+    "states": [
+      {
+        "state": "Draft",
+        "doc_status": "0",
+        "allow_edit": "All"
+      },
+      {
+        "state": "Submitted",
+        "doc_status": "1",
+        "allow_edit": "BB Admin"
+      }
+    ],
+    "transitions": [
+      {
+        "state": "Draft",
+        "action": "Submit",
+        "next_state": "Submitted",
+        "allowed": "BB Front Desk",
+        "allow_self_approval": 1
+      }
+    ]
+  },
+  {
+    "doctype": "Workflow",
+    "workflow_name": "BB Blood Request Workflow",
+    "document_type": "BB Blood Request",
+    "is_active": 1,
+    "workflow_state_field": "workflow_state",
+    "states": [
+      {
+        "state": "Draft",
+        "doc_status": "0",
+        "allow_edit": "All"
+      },
+      {
+        "state": "Submitted",
+        "doc_status": "1",
+        "allow_edit": "BB Admin"
+      }
+    ],
+    "transitions": [
+      {
+        "state": "Draft",
+        "action": "Submit",
+        "next_state": "Submitted",
+        "allowed": "BB Doctor/Requester",
+        "allow_self_approval": 1
+      }
+    ]
+  }
+]

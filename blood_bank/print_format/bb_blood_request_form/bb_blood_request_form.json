@@ -1,0 +1,8 @@
+{
+  "doctype": "Print Format",
+  "name": "BB Blood Request Form",
+  "doc_type": "BB Blood Request",
+  "standard": "Yes",
+  "print_format_type": "Jinja",
+  "html": "<h2>Blood Request</h2>\n<p><b>Request:</b> {{ doc.name }}<br>\n<b>Patient:</b> {{ doc.patient }}<br>\n<b>Priority:</b> {{ doc.priority }}<br>\n<b>Required Date:</b> {{ doc.required_date }}</p>\n\n<table class=\"table table-bordered\">\n  <thead><tr><th>Component</th><th>Quantity</th></tr></thead>\n  <tbody>\n  {% for r in doc.components %}\n    <tr><td>{{ r.component }}</td><td>{{ r.qty }}</td></tr>\n  {% endfor %}\n  </tbody>\n</table>\n"
+}

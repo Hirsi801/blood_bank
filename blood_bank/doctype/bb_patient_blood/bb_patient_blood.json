@@ -1,0 +1,85 @@
+{
+  "doctype": "DocType",
+  "name": "BB Patient Blood",
+  "module": "Blood Bank",
+  "autoname": "BB-ISS-.#####",
+  "fields": [
+    {
+      "fieldname": "patient",
+      "label": "Patient",
+      "fieldtype": "Link",
+      "options": "BB Patient",
+      "reqd": 1
+    },
+    {
+      "fieldname": "blood_unit",
+      "label": "Blood Unit",
+      "fieldtype": "Link",
+      "options": "BB Blood Unit",
+      "reqd": 1
+    },
+    {
+      "fieldname": "component",
+      "label": "Component",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "abo",
+      "label": "ABO",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "rh",
+      "label": "Rh",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "bag_barcode",
+      "label": "Bag/Barcode",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "issued_on",
+      "label": "Issued On",
+      "fieldtype": "Datetime",
+      "reqd": 1
+    },
+    {
+      "fieldname": "dispatch",
+      "label": "Dispatch",
+      "fieldtype": "Link",
+      "options": "BB Dispatch"
+    },
+    {
+      "fieldname": "sales_invoice",
+      "label": "Sales Invoice",
+      "fieldtype": "Link",
+      "options": "Sales Invoice"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "BB Admin",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "BB Dispatcher",
+      "read": 1
+    },
+    {
+      "role": "BB Doctor/Requester",
+      "read": 1
+    },
+    {
+      "role": "BB Billing",
+      "read": 1
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "doctype": "DocType",
+  "name": "BB Patient",
+  "module": "Blood Bank",
+  "autoname": "naming_series:",
+  "naming_series": "BB-PAT-.#####",
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Naming Series",
+      "options": "BB-PAT-.#####",
+      "reqd": 1
+    },
+    {
+      "fieldname": "full_name",
+      "label": "Full Name",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "dob",
+      "label": "Date of Birth",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "gender",
+      "label": "Gender",
+      "fieldtype": "Select",
+      "options": "Male\nFemale\nOther"
+    },
+    {
+      "fieldname": "phone",
+      "label": "Phone",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "email",
+      "label": "Email",
+      "fieldtype": "Data",
+      "options": "Email"
+    },
+    {
+      "fieldname": "abo",
+      "label": "ABO",
+      "fieldtype": "Select",
+      "options": "O\nA\nB\nAB",
+      "reqd": 1
+    },
+    {
+      "fieldname": "rh",
+      "label": "Rh",
+      "fieldtype": "Select",
+      "options": "Positive\nNegative",
+      "reqd": 1
+    },
+    {
+      "fieldname": "customer",
+      "label": "Customer",
+      "fieldtype": "Link",
+      "options": "Customer",
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Traceability"
+    },
+    {
+      "fieldname": "issued_units_html",
+      "fieldtype": "HTML",
+      "label": "Issued Units"
+    },
+    {
+      "fieldname": "reserved_units_html",
+      "fieldtype": "HTML",
+      "label": "Reserved Units"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "BB Admin",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "BB Front Desk",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    },
+    {
+      "role": "BB Doctor/Requester",
+      "read": 1
+    }
+  ]
+}

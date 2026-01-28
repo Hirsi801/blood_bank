@@ -1,0 +1,58 @@
+{
+  "doctype": "DocType",
+  "name": "BB Settings",
+  "module": "Blood Bank",
+  "custom": 0,
+  "is_single": 1,
+  "autoname": "prompt",
+  "fields": [
+    {
+      "fieldname": "default_quarantine_warehouse",
+      "label": "Default Quarantine Warehouse",
+      "fieldtype": "Link",
+      "options": "Warehouse",
+      "reqd": 1
+    },
+    {
+      "fieldname": "default_available_warehouse",
+      "label": "Default Available Warehouse",
+      "fieldtype": "Link",
+      "options": "Warehouse",
+      "reqd": 1
+    },
+    {
+      "fieldname": "default_reserved_warehouse",
+      "label": "Default Reserved Warehouse",
+      "fieldtype": "Link",
+      "options": "Warehouse",
+      "reqd": 1
+    },
+    {
+      "fieldname": "expiring_soon_days",
+      "label": "Expiring Soon Days",
+      "fieldtype": "Int",
+      "default": 7
+    },
+    {
+      "fieldname": "expiry_rules_json",
+      "label": "Expiry Rules JSON (days by component)",
+      "fieldtype": "Code",
+      "options": "JSON"
+    },
+    {
+      "fieldname": "compatibility_rules_json",
+      "label": "Compatibility Rules JSON",
+      "fieldtype": "Code",
+      "options": "JSON"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "BB Admin",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

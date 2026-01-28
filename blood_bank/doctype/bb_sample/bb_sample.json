@@ -1,0 +1,88 @@
+{
+  "doctype": "DocType",
+  "name": "BB Sample",
+  "module": "Blood Bank",
+  "autoname": "naming_series:",
+  "naming_series": "BB-SMP-.#####",
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Naming Series",
+      "options": "BB-SMP-.#####",
+      "reqd": 1
+    },
+    {
+      "fieldname": "sample_type",
+      "label": "Sample Type",
+      "fieldtype": "Select",
+      "options": "Patient\nDonation",
+      "reqd": 1
+    },
+    {
+      "fieldname": "patient",
+      "label": "Patient",
+      "fieldtype": "Link",
+      "options": "BB Patient",
+      "depends_on": "eval:doc.sample_type=='Patient'"
+    },
+    {
+      "fieldname": "donor",
+      "label": "Donor",
+      "fieldtype": "Link",
+      "options": "BB Donor",
+      "depends_on": "eval:doc.sample_type=='Donation'"
+    },
+    {
+      "fieldname": "donation",
+      "label": "Donation",
+      "fieldtype": "Link",
+      "options": "BB Donation",
+      "depends_on": "eval:doc.sample_type=='Donation'"
+    },
+    {
+      "fieldname": "collected_by",
+      "label": "Collected By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "collected_on",
+      "label": "Collected On",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "received_by_lab_on",
+      "label": "Received By Lab On",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Ordered\nCollected\nReceived\nTesting\nCompleted",
+      "reqd": 1,
+      "default": "Ordered"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "BB Admin",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "BB Sample Collector",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    },
+    {
+      "role": "BB Lab Tech",
+      "read": 1,
+      "write": 1
+    }
+  ]
+}

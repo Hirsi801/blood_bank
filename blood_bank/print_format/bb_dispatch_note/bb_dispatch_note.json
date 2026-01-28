@@ -1,0 +1,8 @@
+{
+  "doctype": "Print Format",
+  "name": "BB Dispatch Note",
+  "doc_type": "BB Dispatch",
+  "standard": "Yes",
+  "print_format_type": "Jinja",
+  "html": "<h2>Blood Dispatch Note</h2>\n<p><b>Dispatch:</b> {{ doc.name }}<br>\n<b>Patient:</b> {{ doc.patient }}<br>\n<b>Date/Time:</b> {{ doc.dispatch_datetime }}<br>\n<b>Receiver:</b> {{ doc.receiver_name or '' }}<br>\n<b>Dispatched By:</b> {{ doc.dispatched_by or '' }}</p>\n\n<h3>Units</h3>\n<table class=\"table table-bordered\">\n  <thead><tr><th>Bag/Barcode</th><th>Component</th><th>Group</th><th>Unit Ref</th></tr></thead>\n  <tbody>\n  {% for r in doc.units %}\n    <tr>\n      <td>{{ r.bag_barcode }}</td>\n      <td>{{ r.component }}</td>\n      <td>{{ r.abo }} {{ r.rh }}</td>\n      <td>{{ r.blood_unit }}</td>\n    </tr>\n  {% endfor %}\n  </tbody>\n</table>\n"
+}

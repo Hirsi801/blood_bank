@@ -1,0 +1,117 @@
+{
+  "doctype": "DocType",
+  "name": "BB Blood Request",
+  "module": "Blood Bank",
+  "autoname": "naming_series:",
+  "naming_series": "BB-REQ-.#####",
+  "workflow_state_field": "workflow_state",
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Naming Series",
+      "options": "BB-REQ-.#####",
+      "reqd": 1
+    },
+    {
+      "fieldname": "patient",
+      "label": "Patient",
+      "fieldtype": "Link",
+      "options": "BB Patient",
+      "reqd": 1
+    },
+    {
+      "fieldname": "priority",
+      "label": "Priority",
+      "fieldtype": "Select",
+      "options": "Routine\nUrgent\nSTAT",
+      "default": "Routine",
+      "reqd": 1
+    },
+    {
+      "fieldname": "required_date",
+      "label": "Required Date",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "requester",
+      "label": "Requester",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "workflow_state",
+      "label": "Workflow State",
+      "fieldtype": "Data",
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Requested Components"
+    },
+    {
+      "fieldname": "components",
+      "label": "Components",
+      "fieldtype": "Table",
+      "options": "BB Blood Request Component"
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break",
+      "label": "References"
+    },
+    {
+      "fieldname": "allocation",
+      "label": "Allocation",
+      "fieldtype": "Link",
+      "options": "BB Allocation",
+      "read_only": 1
+    },
+    {
+      "fieldname": "crossmatch",
+      "label": "Crossmatch",
+      "fieldtype": "Link",
+      "options": "BB Crossmatch",
+      "read_only": 1
+    },
+    {
+      "fieldname": "dispatch",
+      "label": "Dispatch",
+      "fieldtype": "Link",
+      "options": "BB Dispatch",
+      "read_only": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "BB Admin",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "BB Front Desk",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    },
+    {
+      "role": "BB Doctor/Requester",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    },
+    {
+      "role": "BB Storekeeper",
+      "read": 1,
+      "write": 1
+    },
+    {
+      "role": "BB Dispatcher",
+      "read": 1
+    }
+  ]
+}

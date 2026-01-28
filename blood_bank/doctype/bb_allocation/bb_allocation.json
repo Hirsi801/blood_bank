@@ -1,0 +1,56 @@
+{
+  "doctype": "DocType",
+  "name": "BB Allocation",
+  "module": "Blood Bank",
+  "autoname": "BB-ALOC-.#####",
+  "fields": [
+    {
+      "fieldname": "request",
+      "label": "Request",
+      "fieldtype": "Link",
+      "options": "BB Blood Request",
+      "reqd": 1
+    },
+    {
+      "fieldname": "patient",
+      "label": "Patient",
+      "fieldtype": "Link",
+      "options": "BB Patient",
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "RESERVED\nCANCELLED",
+      "default": "RESERVED",
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Allocated Units"
+    },
+    {
+      "fieldname": "units",
+      "label": "Units",
+      "fieldtype": "Table",
+      "options": "BB Allocation Unit"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "BB Admin",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "BB Storekeeper",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    }
+  ]
+}

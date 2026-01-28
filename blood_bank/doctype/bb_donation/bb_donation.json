@@ -1,0 +1,92 @@
+{
+  "doctype": "DocType",
+  "name": "BB Donation",
+  "module": "Blood Bank",
+  "autoname": "naming_series:",
+  "naming_series": "BB-DON-.#####",
+  "workflow_state_field": "workflow_state",
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Naming Series",
+      "options": "BB-DON-.#####",
+      "reqd": 1
+    },
+    {
+      "fieldname": "donor",
+      "label": "Donor",
+      "fieldtype": "Link",
+      "options": "BB Donor",
+      "reqd": 1
+    },
+    {
+      "fieldname": "donation_datetime",
+      "label": "Donation Date/Time",
+      "fieldtype": "Datetime",
+      "reqd": 1
+    },
+    {
+      "fieldname": "collector",
+      "label": "Collected By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "workflow_state",
+      "label": "Workflow State",
+      "fieldtype": "Data",
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Units"
+    },
+    {
+      "fieldname": "planned_units",
+      "label": "Planned Units",
+      "fieldtype": "Table",
+      "options": "BB Donation Unit Plan"
+    },
+    {
+      "fieldname": "units_created",
+      "label": "Units Created",
+      "fieldtype": "Check",
+      "default": 0,
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break",
+      "label": "Linkages"
+    },
+    {
+      "fieldname": "sample",
+      "label": "Sample",
+      "fieldtype": "Link",
+      "options": "BB Sample",
+      "read_only": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "BB Admin",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "BB Front Desk",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    },
+    {
+      "role": "BB Storekeeper",
+      "read": 1,
+      "write": 1
+    }
+  ]
+}
